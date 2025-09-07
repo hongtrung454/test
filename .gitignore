@@ -1,0 +1,4 @@
+bin/
+.classpath
+# Ignore file with .project tail (eclipse configuration)
+.project
